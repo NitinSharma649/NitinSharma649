@@ -85,6 +85,35 @@ Today I lead the Backend Platform team at **Bavio Interactive**. The team owns t
 
 </details>
 
+### 🏢 What I've built
+
+**3,000+ commits across 40+ production services** in real-money gaming (poker, rummy and partner platforms).
+
+#### ♠️ Poker game engine & platform · 2026
+- **Poker engine core** and its **public and private game APIs**
+- **Server allocation service:** ML-based allocation of game servers across multi-cluster Kubernetes
+- **Game server & lobby (Node.js):** real-time table listing and lobby backed by Redis
+- **State sync service:** keeps game data consistent across services
+- **Poker odds engine over gRPC:** replaced the earlier Node.js odds service
+- **Game data services:** hand history, player notes, splash and leaderboards, scheduled game-data jobs
+- **Platform gateway:** Nginx edge routing for game services
+
+#### ⚡ Backend-for-frontend & serverless · 2024–2026
+- **BFF layer** for the game clients
+- **AWS Lambda services:** leaderboards and player notes
+- **Ticketing, game login API and accounting tooling**
+- **Bot clients** for game-server testing, plus CI/CD tooling for the engine
+
+#### 🏗️ Back office, web & partner platforms · 2021–2024
+- **PokerBaazi back office:** built from scratch, my largest codebase (800+ commits)
+- **Rummy web platform, website APIs and back office**, including the transactional APIs
+- **Partner & affiliate APIs:** partner network, affiliate platform and vendor integrations
+- **Platform services:** OAuth, location compliance checks, KYC data migration and notifications
+
+#### ☁️ Infra & R&D
+- **Terraform infrastructure** for one-click provisioning
+- **Monorepo pipelines, JMeter load testing and service boilerplates**
+
 ### 🧪 Side projects
 
 - [**chessai-servers**](https://github.com/NitinSharma649/chessai-servers) · [**chessai-server**](https://github.com/NitinSharma649/chessai-server): multiplayer chess with an AI opponent (TypeScript / Node.js)
