@@ -5,6 +5,7 @@
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/nitinsharma649/"><img src="https://img.shields.io/badge/LinkedIn-nitinsharma649-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0008-9112-9438"><img src="https://img.shields.io/badge/ORCID-0009--0008--9112--9438-A6CE39?logo=orcid&logoColor=white" alt="ORCID"></a>
   <img src="https://img.shields.io/badge/Experience-9%2B_years-2ea44f" alt="9+ years">
   <img src="https://img.shields.io/badge/Services_built-25%2B-8250df" alt="25+ services built">
   <img src="https://img.shields.io/badge/In_production-13%2B-d73a49" alt="13+ in production">
