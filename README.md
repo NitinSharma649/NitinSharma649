@@ -117,7 +117,7 @@ Today I lead the Backend Platform team at **Bavio Interactive**. The team owns t
 
 ### 🧪 Side projects
 
-- [**AI Engineer Path**](https://nitinsharma649.github.io/ai-engineer-path/) ([repo](https://github.com/NitinSharma649/ai-engineer-path)): a free course from zero to AI engineer, with 76 lessons on Python, SQL, statistics, ML, deep learning, NLP, computer vision, deployment, Generative AI and agents, plus interview prep. It includes [Agent Academy](https://nitinsharma649.github.io/ai-engineer-path/agent-academy/), a deep dive on AI agents.
+- [**AI Engineer Path**](https://aiengineerpath.pages.dev/): a free course from zero to AI engineer, with 76 lessons on Python, SQL, statistics, ML, deep learning, NLP, computer vision, deployment, Generative AI and agents, plus practice exercises, quizzes, a final exam and interview prep. It includes [Agent Academy](https://aiengineerpath.pages.dev/agent-academy/), a deep dive on AI agents.
 - [**chessai-servers**](https://github.com/NitinSharma649/chessai-servers) · [**chessai-server**](https://github.com/NitinSharma649/chessai-server): multiplayer chess with an AI opponent (TypeScript / Node.js)
 - [**laravel-docker**](https://github.com/NitinSharma649/laravel-docker): Dockerised Laravel development setup
 - [**dynamodb-table-migration**](https://github.com/NitinSharma649/dynamodb-table-migration): scripts for migrating AWS DynamoDB tables
